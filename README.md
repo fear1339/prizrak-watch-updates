@@ -10,12 +10,16 @@
 
 Версии 1.4 и 1.5 получают первое обновление только с [основного сервера](https://prizrak-watch-updates.eternaltulip8.chatgpt.site/).
 
+## Версия 1.5.2
+
+Поиск, багажник и автозапуск теперь различают отсутствие скорости и движение. Часы повторно запрашивают данные один раз. В разделе «Состояние» видны скорость авто, GPS, обороты и зажигание. Без подтверждения остановки команды остаются заблокированы.
+
 ## Файлы
 
 - [Сведения о версии](https://raw.githubusercontent.com/fear1339/prizrak-watch-updates/main/v2/latest.json)
-- [Подписанный APK 1.5.1](https://raw.githubusercontent.com/fear1339/prizrak-watch-updates/main/v2/releases/prizrak-watch-v16.apk)
-- [Предыдущая версия 1.5](https://raw.githubusercontent.com/fear1339/prizrak-watch-updates/main/v2/releases/prizrak-watch-v15.apk)
+- [Подписанный APK 1.5.2](https://raw.githubusercontent.com/fear1339/prizrak-watch-updates/main/v2/releases/prizrak-watch-v17.apk)
+- [Предыдущая версия 1.5.1](https://raw.githubusercontent.com/fear1339/prizrak-watch-updates/main/v2/releases/prizrak-watch-v16.apk)
 
-SHA-256 файла 1.5.1 — `c04e309632586814353e57e2532fc72e084b4511281545f494a8e0354f7ef886`
+SHA-256 файла 1.5.2 — `f3eb204ec15af1392477031c431b7af4aea0e5c00964825bdc8769a3e2e0716a`
 
 Клиент проверяет пакет, код версии, размер, SHA-256 и сертификат подписи APK.
